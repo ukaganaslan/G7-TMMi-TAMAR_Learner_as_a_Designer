@@ -3,7 +3,7 @@
 TMMi v2.0 Level 3 ve TAMAR R1.3 için tarayıcıda oynanan, etkileşimli bir vaka çalışması.
 Öğrenen, kurgusal bir şirketin kanıtlarını inceler, derece verir ve kararını uzman kararıyla karşılaştırır.
 
-SENG 440 dersi için CO4_G07 Sergenella takımı tarafından hazırlandı.
+SENG 440 dersi için Group 7 tarafından hazırlandı.
 
 **Canlı site:** https://ukaganaslan.github.io/ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer/
 
