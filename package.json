@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "python3 -m http.server 8080",
+    "dev": "python3 -m http.server 8080 --bind 127.0.0.1",
     "test": "node --test tests/*.test.mjs",
     "validate": "node scripts/validate.mjs",
     "validate:strict": "node scripts/validate.mjs --strict",

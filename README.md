@@ -26,12 +26,12 @@ Gereken: Python 3 (yalnızca dosyaları sunmak için) ve depoyu indirmek için G
 ```bash
 git clone https://github.com/ukaganaslan/ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer.git
 cd ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer
-python3 -m http.server 8080
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
 Tarayıcıda http://localhost:8080/site/ adresini aç. Durdurmak için terminalde `Ctrl+C`.
 
-Windows'ta `python3` bulunamazsa `python -m http.server 8080` yaz. Dosyayı çift tıklayarak açmak işe yaramaz; site içeriği bir sunucudan okur.
+Windows'ta `python3` bulunamazsa `python -m http.server 8080 --bind 127.0.0.1` yaz. Dosyayı çift tıklayarak açmak işe yaramaz; site içeriği bir sunucudan okur.
 
 ## Test
 
