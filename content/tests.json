@@ -1,0 +1,214 @@
+{
+  "pre": [
+    {
+      "id": "Q01",
+      "outcome": "LO1",
+      "stem": "Bir kayıt eğitim katılımı ve muafiyetleri gösteriyor. Hangi TTP pratiği?",
+      "options": [
+        "P2.2",
+        "P2.1",
+        "Hiçbiri; eğitim kayıtları kapsam dışıdır",
+        "P2.3"
+      ],
+      "answer": "P2.2",
+      "explanation": "TTP P2.2 eğitim kayıtları, s.86."
+    },
+    {
+      "id": "Q02",
+      "outcome": "LO1",
+      "stem": "Bir ekip non-functional test tekniklerini seçiyor. Hangi NFT hedefi?",
+      "options": [
+        "G1",
+        "G2",
+        "G3",
+        "Hiçbiri; NFT kapsam dışıdır"
+      ],
+      "answer": "G2",
+      "explanation": "NFT G2 test yaklaşımı, s.97–98."
+    },
+    {
+      "id": "Q03",
+      "outcome": "LO2",
+      "stem": "Teyitli kanıtlar yaygın ve sistematik uygulama gösteriyor; sınırlı bir belge eksikliği amaca önemli zarar vermiyor. Derece?",
+      "options": [
+        "NR",
+        "P",
+        "L",
+        "N"
+      ],
+      "answer": "L",
+      "explanation": "TAMAR §3.4.2.4.1, s.14."
+    },
+    {
+      "id": "Q04",
+      "outcome": "LO3",
+      "stem": "2 alan, 2 yöntem, 2 boyut, 10 proje: minimum örneklem?",
+      "options": [
+        "8",
+        "10",
+        "6",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "2+2+2+log10(10)=7; TAMAR Ek 1 s.26."
+    },
+    {
+      "id": "Q05",
+      "outcome": "LO3",
+      "stem": "Uygulanabilir bir süreç alanında teyitsiz mülakat beyanı dışında veri yok. Derece?",
+      "options": [
+        "NR",
+        "N",
+        "NA",
+        "P"
+      ],
+      "answer": "NR",
+      "explanation": "NR: yetersiz veri; NA: uygulanamaz alan. TAMAR s.15."
+    },
+    {
+      "id": "Q06",
+      "outcome": "LO3",
+      "stem": "Level 2 alanları F/L; Level 3 alanlarından biri NR, diğerleri F. Ulaşılan seviye?",
+      "options": [
+        "Level 3",
+        "Level 2",
+        "Level 1",
+        "Level 4"
+      ],
+      "answer": "Level 2",
+      "explanation": "P veya NR Level 3 başarısını engeller; TAMAR s.15,30."
+    },
+    {
+      "id": "Q07",
+      "outcome": "LO4",
+      "stem": "Onaylı inceleme yaklaşımı var, uygulama kaydı yok. Ne çıkarılabilir?",
+      "options": [
+        "Belge tek başına F derecesi sağlar",
+        "Fiili uygulama tamdır",
+        "Yalnızca tanımlama gösterilmiştir",
+        "Pratik uygulanamaz"
+      ],
+      "answer": "Yalnızca tanımlama gösterilmiştir",
+      "explanation": "TMMi s.92–93,104–106: tanımlama ve uygulama ayrıdır."
+    },
+    {
+      "id": "Q08",
+      "outcome": "LO5",
+      "stem": "Bütçe 4 gün. Aynı maliyetli iki öneriden biri teyitli eğitim etkinliği açığını gideriyor; diğeri katkısı ölçülmemiş yeni araç. Hangisi öncelikli?",
+      "options": [
+        "İkisi de zorunlu",
+        "Kanıtları dikkate almadan rastgele seçim",
+        "Yeni araç",
+        "Teyitli açığı gideren öneri"
+      ],
+      "answer": "Teyitli açığı gideren öneri",
+      "explanation": "TO G4, s.78–81: ihtiyaç, etki ve kaynak temelli önceliklendirme."
+    }
+  ],
+  "post": [
+    {
+      "id": "Q01",
+      "outcome": "LO1",
+      "stem": "Bir kayıt rol atamalarında eğitim geçmişini gösteriyor. Hangi TTP pratiği?",
+      "options": [
+        "Hiçbiri; eğitim kayıtları kapsam dışıdır",
+        "P2.3",
+        "P2.2",
+        "P2.1"
+      ],
+      "answer": "P2.2",
+      "explanation": "TTP P2.2 eğitim kayıtları, s.86."
+    },
+    {
+      "id": "Q02",
+      "outcome": "LO1",
+      "stem": "Bir ekip ölçülebilir performans çıkış kriterleri belirliyor. Hangi NFT hedefi?",
+      "options": [
+        "G3",
+        "Hiçbiri; NFT kapsam dışıdır",
+        "G1",
+        "G2"
+      ],
+      "answer": "G2",
+      "explanation": "NFT G2 test yaklaşımı, s.97–98."
+    },
+    {
+      "id": "Q03",
+      "outcome": "LO2",
+      "stem": "Teyitli kanıtlar yaygın ve sistematik uygulama gösteriyor; küçük bir kayıt gecikmesi amaca önemli zarar vermiyor. Derece?",
+      "options": [
+        "L",
+        "N",
+        "NR",
+        "P"
+      ],
+      "answer": "L",
+      "explanation": "TAMAR §3.4.2.4.1, s.14."
+    },
+    {
+      "id": "Q04",
+      "outcome": "LO3",
+      "stem": "2 alan, 2 yöntem, 2 boyut, 100 proje: minimum örneklem?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "6"
+      ],
+      "answer": "8",
+      "explanation": "2+2+2+log10(100)=8; TAMAR Ek 1 s.26."
+    },
+    {
+      "id": "Q05",
+      "outcome": "LO3",
+      "stem": "Uygulanabilir bir süreç alanında çelişkili ve yetersiz veri dışında veri yok. Derece?",
+      "options": [
+        "NA",
+        "P",
+        "NR",
+        "N"
+      ],
+      "answer": "NR",
+      "explanation": "NR: yetersiz veri; NA: uygulanamaz alan. TAMAR s.15."
+    },
+    {
+      "id": "Q06",
+      "outcome": "LO3",
+      "stem": "Level 2 alanları F/L; Level 3 alanlarından biri P, diğerleri F. Ulaşılan seviye?",
+      "options": [
+        "Level 1",
+        "Level 4",
+        "Level 3",
+        "Level 2"
+      ],
+      "answer": "Level 2",
+      "explanation": "P veya NR Level 3 başarısını engeller; TAMAR s.15,30."
+    },
+    {
+      "id": "Q07",
+      "outcome": "LO4",
+      "stem": "Onaylı süreç uyarlama rehberi var, uygulama kaydı yok. Ne çıkarılabilir?",
+      "options": [
+        "Yalnızca tanımlama gösterilmiştir",
+        "Pratik uygulanamaz",
+        "Belge tek başına F derecesi sağlar",
+        "Fiili uygulama tamdır"
+      ],
+      "answer": "Yalnızca tanımlama gösterilmiştir",
+      "explanation": "TMMi s.92–93,104–106: tanımlama ve uygulama ayrıdır."
+    },
+    {
+      "id": "Q08",
+      "outcome": "LO5",
+      "stem": "Bütçe 5 gün. Aynı maliyetli iki öneriden biri teyitli ekipler arası süreç kontrolü açığını gideriyor; diğeri katkısı ölçülmemiş yeni araç. Hangisi öncelikli?",
+      "options": [
+        "Yeni araç",
+        "Teyitli açığı gideren öneri",
+        "İkisi de zorunlu",
+        "Kanıtları dikkate almadan rastgele seçim"
+      ],
+      "answer": "Teyitli açığı gideren öneri",
+      "explanation": "TO G4, s.78–81: ihtiyaç, etki ve kaynak temelli önceliklendirme."
+    }
+  ]
+}

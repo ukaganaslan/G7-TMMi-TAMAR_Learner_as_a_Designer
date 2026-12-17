@@ -1,0 +1,513 @@
+[
+  {
+    "id": "T01",
+    "stage": "planning",
+    "unit": "K6",
+    "owner": "uye1",
+    "outcomes": [
+      "LO3"
+    ],
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 26,
+        "section": "Ek 1 §1.3"
+      }
+    ],
+    "evidence": [],
+    "prompt": "Vaka dosyasındaki 2 alan, 2 teslim modeli, 2 boyut ve 12 proje için TAMAR Ek 1 uyarınca minimum örneklem büyüklüğünü hesaplayın.",
+    "interaction": {
+      "type": "calc",
+      "tolerance": 0
+    },
+    "expert": {
+      "answer": 7,
+      "rationale": "2 + 2 + 2 + log10(12) = 7,079; normal yuvarlama ile 7. TAMAR Ek 1 §1.3 (s.26) uyarınca temsil koşulları ayrıca sağlanmalıdır."
+    },
+    "feedback": {},
+    "misconceptions": [],
+    "minutes": 3
+  },
+  {
+    "id": "T03",
+    "stage": "evidence",
+    "unit": "K4",
+    "owner": "uye2",
+    "outcomes": [
+      "LO1"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 86,
+        "processArea": "3.2 Test Training Program",
+        "goal": "G2"
+      },
+      {
+        "source": "TMMi-v2.0",
+        "page": 92,
+        "processArea": "3.3 Test Process and Integration",
+        "goal": "G3"
+      }
+    ],
+    "evidence": [
+      "EV01",
+      "EV02",
+      "EV03",
+      "EV04"
+    ],
+    "prompt": "Her kanıtı en doğrudan desteklediği birincil pratiğe eşleyin; ikincil destekleri bu görevde kullanmayın.",
+    "interaction": {
+      "type": "sort",
+      "targets": [
+        {
+          "id": "ttp-p22",
+          "label": "TTP P2.2"
+        },
+        {
+          "id": "ttp-p23",
+          "label": "TTP P2.3"
+        },
+        {
+          "id": "tpi-p32",
+          "label": "TPI P3.2"
+        },
+        {
+          "id": "tpi-p33",
+          "label": "TPI P3.3"
+        }
+      ]
+    },
+    "expert": {
+      "answer": {
+        "EV01": "ttp-p22",
+        "EV02": "ttp-p23",
+        "EV03": "tpi-p33",
+        "EV04": "tpi-p32"
+      },
+      "rationale": "EV01 eğitim kayıtlarını (P2.2), EV02 eğitim etkinliğini (P2.3), EV03 süreç uygunluğunu (P3.3), EV04 dağıtım izlemesini (P3.2) birincil olarak destekler. TMMi s.86, 92–93. İkincil destek birincil eşlemeyi değiştirmez."
+    },
+    "feedback": {},
+    "misconceptions": [],
+    "minutes": 4
+  },
+  {
+    "id": "T10",
+    "stage": "practice-rating",
+    "unit": "K4",
+    "owner": "uye2",
+    "outcomes": [
+      "LO2"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 86,
+        "processArea": "3.2 Test Training Program",
+        "goal": "G2",
+        "practice": "P2.2"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 8,
+        "section": "2.2.3.5.1"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 14,
+        "section": "3.4.2.4.1"
+      }
+    ],
+    "evidence": [
+      "EV01",
+      "EV02"
+    ],
+    "prompt": "EV01 ve EV02 üzerinden, eğitim kayıtlarının tutulması ve kullanılması (TTP P2.2) için en uygun derecesini seçin. Eğitim etkinliğini ayrı değerlendirin.",
+    "interaction": {
+      "type": "rate",
+      "requireRationale": true
+    },
+    "expert": {
+      "answer": "L",
+      "rationale": "EV01 (doküman) ve EV02 (mülakat) birbirini teyit ediyor; TAMAR §2.2.3.5.1 (s.8) kapsamındaki kaynak türleri şartı bu pratik için karşılanıyor. Kayıtlar sistematik kullanılıyor; eksik muafiyet gerekçesi ve matris aktarımı pratiğin amacına önemli zarar vermiyor. Bu nedenle L (§3.4.2.4.1, s.14). T02’de ise teyit yoktur ve yeterli veri bulunmadığından NR gerekir."
+    },
+    "feedback": {},
+    "misconceptions": [],
+    "minutes": 3
+  },
+  {
+    "id": "T04",
+    "stage": "practice-rating",
+    "unit": "K4",
+    "owner": "uye2",
+    "outcomes": [
+      "LO2"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 86,
+        "processArea": "3.2 Test Training Program",
+        "goal": "G2",
+        "practice": "P2.3"
+      }
+    ],
+    "evidence": [
+      "EV01",
+      "EV02"
+    ],
+    "prompt": "EV01 ve EV02 üzerinden TTP P2.3 eğitim etkinliğini değerlendirin.",
+    "interaction": {
+      "type": "rate",
+      "requireRationale": true
+    },
+    "expert": {
+      "answer": "P",
+      "rationale": "Altı oturumdan yalnızca ikisinde kazanım değerlendirmesi vardır; program düzeyinde değerlendirme yoktur. Katılım kaydı etkinlik ölçümü değildir (TMMi s.86). Önemli uygulama eksikleri P ile uyumludur (TAMAR s.14)."
+    },
+    "feedback": {},
+    "misconceptions": [
+      {
+        "id": "MC2",
+        "whenAnswer": "F"
+      }
+    ],
+    "minutes": 4
+  },
+  {
+    "id": "T05",
+    "stage": "goal-rating",
+    "unit": "K4",
+    "owner": "uye1",
+    "outcomes": [
+      "LO2",
+      "LO4"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 92,
+        "processArea": "3.3 Test Process and Integration",
+        "goal": "G3"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 14,
+        "section": "3.4.2.3–3.4.2.5"
+      }
+    ],
+    "evidence": [
+      "EV03",
+      "EV04"
+    ],
+    "prompt": "EV03 ve EV04 ile P3.2 ve P3.3 derecelerini inceleyin. P3.1 ve P3.4, değerlendirme ekibinin diğer kanıtlardan verdiği derecelerdir. G3 için en uygun dereceyi seçin.",
+    "interaction": {
+      "type": "goal-rate",
+      "practiceRatings": {
+        "P3.1": "F",
+        "P3.2": "P",
+        "P3.3": "P",
+        "P3.4": "L"
+      },
+      "requireRationale": true
+    },
+    "expert": {
+      "answer": "P",
+      "rationale": "Dağıtım izlemesi ve objektif uygunluk kontrolü üç projeyle sınırlıdır (TMMi s.92–93). F/P/P/L girdilerindeki önemli eksikler G3 için P kararını destekler. Hedef derecesi aritmetik ortalama değildir; daha yüksek karar açık gerekçe gerektirir (TAMAR §3.4.2.3.2–3.4.2.4.2, s.14)."
+    },
+    "feedback": {},
+    "misconceptions": [
+      {
+        "id": "MC3",
+        "whenAnswer": "L"
+      }
+    ],
+    "minutes": 4
+  },
+  {
+    "id": "T06",
+    "stage": "practice-rating",
+    "unit": "K5",
+    "owner": "uye3",
+    "outcomes": [
+      "LO2",
+      "LO4"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 105,
+        "processArea": "3.5 Peer Reviews",
+        "goal": "G2",
+        "practice": "P2.2"
+      }
+    ],
+    "evidence": [
+      "EV05",
+      "EV06"
+    ],
+    "prompt": "EV05 ve EV06 üzerinden PR P2.2 için derece seçin. Kod incelemeleri ile test temelinin QA incelemesini ayırt edin.",
+    "interaction": {
+      "type": "rate",
+      "requireRationale": true
+    },
+    "expert": {
+      "answer": "P",
+      "rationale": "36 yüksek riskli öğenin 12’sinde QA katkısı izlenebiliyor. Kod PR onayları ve onaylı yaklaşım dokümanı fiili test temeli incelemesinin yerine geçmez (TMMi s.105–106). Sınırlı uygulama ve önemli kapsam boşluğu P ile uyumludur (TAMAR s.14)."
+    },
+    "feedback": {},
+    "misconceptions": [
+      {
+        "id": "MC4",
+        "whenAnswer": "F"
+      }
+    ],
+    "minutes": 4
+  },
+  {
+    "id": "T07",
+    "stage": "evidence",
+    "unit": "K5",
+    "owner": "uye3",
+    "outcomes": [
+      "LO1"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 96,
+        "processArea": "3.4 Non-Functional Testing",
+        "goal": "G1"
+      },
+      {
+        "source": "TMMi-v2.0",
+        "page": 97,
+        "processArea": "3.4 Non-Functional Testing",
+        "goal": "G2"
+      }
+    ],
+    "evidence": [
+      "EV07",
+      "EV08"
+    ],
+    "prompt": "EV07 ve EV08 hangi NFT hedeflerini içerik bakımından destekler? Bu aşamada formal derece vermeyin.",
+    "interaction": {
+      "type": "choice",
+      "options": [
+        {
+          "id": "a",
+          "label": "EV07 → G1; EV08 → G2"
+        },
+        {
+          "id": "b",
+          "label": "EV07 → G2; EV08 → G1"
+        },
+        {
+          "id": "c",
+          "label": "Her ikisi yalnızca G2"
+        }
+      ]
+    },
+    "expert": {
+      "answer": "a",
+      "rationale": "EV07 ürün risklerinin belirlenmesi ve analizine (G1), EV08 non-functional test yaklaşımı ve kriterlerine (G2) ilişkindir (TMMi s.95–99). İçerik eşlemesi teyit yeterliliğinden ayrıdır."
+    },
+    "feedback": {},
+    "misconceptions": [],
+    "minutes": 3
+  },
+  {
+    "id": "T02",
+    "stage": "practice-rating",
+    "unit": "K6",
+    "owner": "uye3",
+    "outcomes": [
+      "LO3"
+    ],
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.2.7"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 27,
+        "section": "Ek 1 §1.4"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 8,
+        "section": "2.2.3.5.1"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.2.6"
+      },
+      {
+        "source": "TMMi-v2.0",
+        "page": 96,
+        "processArea": "3.4 Non-Functional Testing",
+        "goal": "G1"
+      }
+    ],
+    "evidence": [
+      "EV07",
+      "EV08"
+    ],
+    "prompt": "NFT kapsam dahilindedir. Elimizde yalnızca EV07 ve EV08 var; beyanlar bağımsız dokümanlarla teyit edilmedi. NFT G1 için güvenilir bir derece belirlenebilir mi?",
+    "interaction": {
+      "type": "choice",
+      "options": [
+        {
+          "id": "NA",
+          "label": "Not Applicable"
+        },
+        {
+          "id": "NR",
+          "label": "Not Rated"
+        },
+        {
+          "id": "P",
+          "label": "Partially Achieved"
+        },
+        {
+          "id": "N",
+          "label": "Not Achieved"
+        }
+      ]
+    },
+    "expert": {
+      "answer": "NR",
+      "rationale": "EV07 ve EV08 bağımsız dokümanlarla teyit edilmemiştir. T10’un aksine mülakat ve doküman teyidi sağlanmadığından (§2.2.3.5.1, s.8) yeterli veri yoktur: NR (§3.4.2.7.1, s.15). P ve N uygulama düzeyini belirlemeye yeterli veri gerektirir. NFT uygulanabilir olduğundan NA yanlış; NA yalnızca uygulanamaz süreç alanları içindir (§3.4.2.6)."
+    },
+    "feedback": {},
+    "misconceptions": [
+      {
+        "id": "MC1",
+        "whenAnswer": "P"
+      }
+    ],
+    "minutes": 3
+  },
+  {
+    "id": "T08",
+    "stage": "pa-ml-rating",
+    "unit": "K6",
+    "owner": "uye1",
+    "outcomes": [
+      "LO3"
+    ],
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.3.4–3.4.3.5"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 30,
+        "section": "Ek 2 §2.2.4–2.2.5"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.2.7.3"
+      }
+    ],
+    "evidence": [],
+    "prompt": "Aşağıdaki Level 3 süreç alanı dereceleri değerlendirme simülasyonunun birleşik girdileridir (diğer hedefler için ek varsayımsal değerlendirme sonuçları verilmiştir). Level 2 dereceleri vaka dosyasındadır. Ulaşılan en yüksek seviye hangisidir?\n\n| Süreç alanı | Derece |\n|---|---|\n| 3.1 TO | P |\n| 3.2 TTP | P |\n| 3.3 TPI | P |\n| 3.4 NFT | NR |\n| 3.5 PR | P |",
+    "interaction": {
+      "type": "choice",
+      "options": [
+        {
+          "id": "L3",
+          "label": "Level 3"
+        },
+        {
+          "id": "L2",
+          "label": "Level 2"
+        },
+        {
+          "id": "L1",
+          "label": "Level 1"
+        }
+      ]
+    },
+    "expert": {
+      "answer": "L2",
+      "rationale": "§3.4.2.7.3 gereği NFT NR olduğundan Level 3 NR olur. NR giderilse bile mevcut P dereceleri §3.4.3.5 uyarınca Level 3 başarısını engeller. Level 2 alanları F/L olduğundan ulaşılan seviye 2’dir. TO için P, EV09’daki taslak plan ve uygulama eksikliğiyle uyumlu varsayımsal birleşik süreç alanı derecesidir."
+    },
+    "feedback": {},
+    "misconceptions": [
+      {
+        "id": "MC5",
+        "whenAnswer": "L3"
+      }
+    ],
+    "minutes": 3
+  },
+  {
+    "id": "T09",
+    "stage": "improvement",
+    "unit": "K4",
+    "owner": "uye2",
+    "outcomes": [
+      "LO5"
+    ],
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 78,
+        "processArea": "3.1 Test Organization",
+        "goal": "G4"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 35,
+        "section": "Ek 4 §4.5"
+      }
+    ],
+    "evidence": [
+      "EV09"
+    ],
+    "prompt": "8 iş günlük bütçeyle süreç iyileştirme portföyünü seçin. Etki, kanıt güvenilirliği ve kapsamı gerekçelendirin.",
+    "interaction": {
+      "type": "rank",
+      "budget": 8,
+      "options": [
+        {
+          "id": "i1",
+          "label": "Eğitim kazanım değerlendirmesini yaygınlaştır",
+          "cost": 3
+        },
+        {
+          "id": "i2",
+          "label": "Riskli gereksinimlerde QA incelemesi ve süreç uygunluk kontrolünü yaygınlaştır",
+          "cost": 5
+        },
+        {
+          "id": "i3",
+          "label": "Yeni gösterge paneli kur",
+          "cost": 6
+        },
+        {
+          "id": "i4",
+          "label": "Y1 non-functional risk analizi ve çıkış kriterlerini yeniden tasarla",
+          "cost": 5
+        }
+      ]
+    },
+    "expert": {
+      "answer": [
+        "i1",
+        "i2"
+      ],
+      "rationale": "i1+i2, 8 iş gününde birden fazla ekipte gözlenen eğitim ve erken inceleme/süreç kontrolü açıklarını hedefler. i1+i4 de bütçeye sığar; ancak NFT bulgusu teyit beklemektedir. Bu tercih acil ürün riskini erteleme anlamına gelmez; ayrı operasyonel müdahale varsayılmıştır."
+    },
+    "feedback": {},
+    "misconceptions": [],
+    "minutes": 4
+  }
+]

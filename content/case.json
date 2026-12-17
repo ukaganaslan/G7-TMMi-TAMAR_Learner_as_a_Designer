@@ -1,0 +1,29 @@
+{
+  "company": {
+    "name": "İvmerenk Sigorta Teknolojileri",
+    "sector": "Sigorta yazılımları (B2B); sağlık sigortası ve konut sigortası",
+    "size": "96 çalışan; tek yazılım teslimat organizasyon birimi, dört ürün ekibi; 12 QA uzmanı"
+  },
+  "context": "Ankara merkezli, tamamen kurgusal bir şirket. Ekip Mavi ve Ekip Yeşil Scrum ile çalışır; Ekip Turuncu ve Ekip Mor aşamalı (traditional) teslim modeli kullanır. Mavi ve Turuncu sağlık, Yeşil ve Mor konut sigortası alanındadır. Küçük ve orta ölçekli projeler vardır. Son 12 ayda (1 Aralık 2025–30 Kasım 2026) her ekip üç proje teslim etmiş, toplam 12 proje tamamlanmıştır. Değerlendirme birimi dört ekibi de kapsar. QA uzmanları ekiplerde yer alır; merkezi kalite ofisi ortak test süreci, eğitim ve süreç varlıklarını yönetir. Agile ekiplerde CI/CD ve backlog refinement, aşamalı ekiplerde sürüm kapıları ve doküman incelemeleri kullanılır. Örneklem için yedi proje kodu: M1 (küçük), M2 (orta), Y1 (küçük), Y2 (orta), T1 (küçük), T2 (orta), R1 (orta). M=Mavi, Y=Yeşil, T=Turuncu, R=Mor. Tüm teslim modelleri, boyut-model kombinasyonları, alanlar ve ekipler temsil edilir. Bu eğitim vakasında yalnızca seçili kanıt alıntıları sunulur; tam formal değerlendirme dosyası değildir. Test Organization (TO), test organizasyonunu ve uzmanlık rollerini kurmayı, kariyer gelişimini ve kurumsal test süreci iyileştirmelerini sistematik biçimde yönetmeyi amaçlar.",
+  "trigger": "18 Kasım 2026 tarihinde konut sigortası hasar portalındaki yeni sürüm, yoğun başvuru sırasında yanıt süresi hedefini aşmış ve başvuru kuyruğu oluşmuştur. İş ortağı, yaklaşan sözleşme yenilemesi için Level 3 sertifikasyonuna yönelik hazırlıkların gösterilmesini talep etmiştir. Yönetim, farklı ekiplerdeki eğitim etkinliği, ortak test sürecinin benimsenmesi, erken incelemeler ve non-functional risk/test yaklaşımı hakkında objektif değerlendirme başlatmıştır. Öğrenen, Aralık 2026 tarihli formal değerlendirme hazırlığının sınırlı bir eğitim simülasyonunda görev alır.",
+  "assessment": {
+    "type": "formal",
+    "targetLevel": 3,
+    "sponsor": "Teknoloji ve Kalite Direktörü (kurgusal rol)",
+    "learnerRole": "Dış değerlendirme ekibi üyesi",
+    "level2Ratings": {
+      "2.1": "F",
+      "2.2": "F",
+      "2.3": "L",
+      "2.4": "F",
+      "2.5": "F",
+      "2.6": "F"
+    },
+    "sampling": {
+      "domains": 2,
+      "methods": 2,
+      "sizes": 2,
+      "projects": 12
+    }
+  }
+}

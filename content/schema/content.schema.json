@@ -1,0 +1,555 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sergenella/content.schema.json",
+  "title": "Sergenella TMMi öğrenme materyali içerik şeması",
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "description": "TMMi v2.0 veya TAMAR R1.3 referansı. Sayfa numarası zorunlu (MR4).",
+      "required": [
+        "source",
+        "page"
+      ],
+      "properties": {
+        "source": {
+          "enum": [
+            "TMMi-v2.0",
+            "TAMAR-R1.3"
+          ]
+        },
+        "processArea": {
+          "type": "string",
+          "examples": [
+            "3.2 Test Training Program"
+          ]
+        },
+        "goal": {
+          "type": "string",
+          "pattern": "^G[0-9]$"
+        },
+        "practice": {
+          "type": "string",
+          "pattern": "^P[0-9]\\.[0-9]$"
+        },
+        "section": {
+          "type": "string",
+          "description": "TAMAR bölüm no, örn. 3.4.3.4 veya Ek 1"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "rating": {
+      "enum": [
+        "N",
+        "P",
+        "L",
+        "F",
+        "NA",
+        "NR"
+      ]
+    },
+    "unit": {
+      "enum": [
+        "K4",
+        "K5",
+        "K6"
+      ]
+    },
+    "member": {
+      "enum": [
+        "uye1",
+        "uye2",
+        "uye3"
+      ]
+    },
+    "questionList": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "outcome",
+          "stem",
+          "options",
+          "answer",
+          "explanation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^Q[0-9]{2}$"
+          },
+          "outcome": {
+            "type": "string"
+          },
+          "stem": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2
+          },
+          "answer": {
+            "type": "string"
+          },
+          "explanation": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "files": {
+    "outcomes.json": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "text",
+          "bloom",
+          "units"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^LO[0-9]$"
+          },
+          "text": {
+            "type": "string",
+            "description": "Ölçülebilir fiille: 'ayırt eder', 'derecelendirir', 'gerekçelendirir'"
+          },
+          "bloom": {
+            "enum": [
+              "remember",
+              "understand",
+              "apply",
+              "analyze",
+              "evaluate",
+              "create"
+            ]
+          },
+          "units": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/unit"
+            }
+          }
+        }
+      }
+    },
+    "case.json": {
+      "type": "object",
+      "required": [
+        "company",
+        "context",
+        "trigger",
+        "assessment"
+      ],
+      "properties": {
+        "company": {
+          "type": "object",
+          "required": [
+            "name",
+            "sector",
+            "size"
+          ],
+          "description": "Kurgusal şirket. Rotaşa veya gerçek şirket olamaz."
+        },
+        "context": {
+          "type": "string",
+          "description": "Agile/DevOps/AI bağlamı, ekipler, teslim modelleri"
+        },
+        "trigger": {
+          "type": "string",
+          "description": "Değerlendirmeyi tetikleyen olay"
+        },
+        "assessment": {
+          "type": "object",
+          "required": [
+            "type",
+            "targetLevel",
+            "sponsor",
+            "learnerRole"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "formal",
+                "informal"
+              ]
+            },
+            "targetLevel": {
+              "enum": [
+                2,
+                3
+              ]
+            },
+            "sponsor": {
+              "type": "string"
+            },
+            "learnerRole": {
+              "type": "string"
+            },
+            "level2Ratings": {
+              "type": "object",
+              "description": "Önceden bilinen L2 süreç alanı dereceleri; anahtar '2.1'..'2.6', değer rating"
+            },
+            "sampling": {
+              "type": "object",
+              "properties": {
+                "domains": {
+                  "type": "integer"
+                },
+                "methods": {
+                  "type": "integer"
+                },
+                "sizes": {
+                  "type": "integer"
+                },
+                "projects": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "evidence.json": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "title",
+          "body",
+          "supports"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^EV[0-9]{2}$"
+          },
+          "kind": {
+            "enum": [
+              "document",
+              "interview",
+              "metric",
+              "email",
+              "record",
+              "chat",
+              "survey"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "description": "Anonim kaynak, örn. 'Test lideri, Proje B' (TAMAR §3.3.1: non-attributable)"
+          },
+          "body": {
+            "type": "string",
+            "description": "Markdown destekli metin"
+          },
+          "table": {
+            "type": "array",
+            "description": "İsteğe bağlı tablo satırları"
+          },
+          "supports": {
+            "type": "array",
+            "description": "Uzman görüşü: bu kanıt hangi pratiği hangi yönde destekliyor",
+            "items": {
+              "type": "object",
+              "required": [
+                "ref",
+                "strength"
+              ],
+              "properties": {
+                "ref": {
+                  "$ref": "#/$defs/ref"
+                },
+                "strength": {
+                  "enum": [
+                    "strong",
+                    "partial",
+                    "contradicts",
+                    "distractor"
+                  ]
+                },
+                "note": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tasks.json": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "stage",
+          "unit",
+          "owner",
+          "outcomes",
+          "refs",
+          "prompt",
+          "interaction",
+          "expert"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^T[0-9]{2}$"
+          },
+          "stage": {
+            "enum": [
+              "planning",
+              "evidence",
+              "practice-rating",
+              "goal-rating",
+              "pa-ml-rating",
+              "improvement"
+            ]
+          },
+          "unit": {
+            "$ref": "#/$defs/unit"
+          },
+          "owner": {
+            "$ref": "#/$defs/member",
+            "description": "Görevin içerik sahibi"
+          },
+          "outcomes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ref"
+            },
+            "minItems": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Gösterilecek kanıt kimlikleri"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "interaction": {
+            "type": "object",
+            "required": [
+              "type"
+            ],
+            "properties": {
+              "type": {
+                "enum": [
+                  "sort",
+                  "rate",
+                  "goal-rate",
+                  "calc",
+                  "choice",
+                  "rank",
+                  "rationale"
+                ]
+              },
+              "options": {
+                "type": "array",
+                "description": "choice/rank için: {id, label, cost?}"
+              },
+              "multiple": {
+                "type": "boolean"
+              },
+              "targets": {
+                "type": "array",
+                "description": "sort için kutular: {id, label, ref}"
+              },
+              "practiceRatings": {
+                "type": "object",
+                "description": "goal-rate için verilen pratik dereceleri, örn. {\"P2.1\":\"F\"}"
+              },
+              "budget": {
+                "type": "number",
+                "description": "rank için"
+              },
+              "tolerance": {
+                "type": "number",
+                "description": "calc için"
+              },
+              "requireRationale": {
+                "type": "boolean"
+              }
+            }
+          },
+          "expert": {
+            "type": "object",
+            "required": [
+              "answer",
+              "rationale"
+            ],
+            "properties": {
+              "answer": {
+                "description": "Türüne göre: rating harfi, option id(leri), sayı, {evidenceId: targetId} eşlemesi, sıralı id listesi"
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 20,
+                "description": "'Neden' açıklaması (MR7)"
+              },
+              "acceptable": {
+                "type": "array",
+                "description": "Kabul edilebilir alternatif cevaplar (örn. L veya F)"
+              }
+            }
+          },
+          "feedback": {
+            "type": "object",
+            "description": "Seçeneğe özel geri bildirim: anahtar = cevap, değer = metin",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "misconceptions": {
+            "type": "array",
+            "description": "Bu görevde tetiklenebilen yanılgılar: {id, whenAnswer}",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "whenAnswer"
+              ]
+            }
+          },
+          "minutes": {
+            "type": "number",
+            "description": "Tahmini süre; toplam 30–45 dk olmalı (MR2)"
+          }
+        }
+      }
+    },
+    "misconceptions.json": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "statement",
+          "whyWrong",
+          "correct",
+          "refs",
+          "tasks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^MC[0-9]+$"
+          },
+          "statement": {
+            "type": "string",
+            "description": "Yanılgının kendisi, öğrencinin ağzından"
+          },
+          "whyWrong": {
+            "type": "string"
+          },
+          "correct": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/ref"
+            },
+            "minItems": 1
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "tests.json": {
+      "type": "object",
+      "required": [
+        "pre",
+        "post"
+      ],
+      "description": "Ön ve son test; aynı veya paralel sorular. Her biri ≥8 soru (MR8).",
+      "properties": {
+        "pre": {
+          "$ref": "#/$defs/questionList"
+        },
+        "post": {
+          "$ref": "#/$defs/questionList"
+        }
+      }
+    },
+    "mapping.json": {
+      "type": "array",
+      "description": "TMMi eşleme ve hizalama tablolarının kaynağı",
+      "items": {
+        "type": "object",
+        "required": [
+          "unit",
+          "ref",
+          "purposeTaught",
+          "tasks"
+        ],
+        "properties": {
+          "unit": {
+            "$ref": "#/$defs/unit"
+          },
+          "ref": {
+            "$ref": "#/$defs/ref"
+          },
+          "purposeTaught": {
+            "type": "boolean",
+            "description": "Süreç alanının amacı tanıtılıyor mu"
+          },
+          "inDepth": {
+            "type": "boolean",
+            "description": "Bu hedef bir görevle derinlemesine işleniyor mu"
+          },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

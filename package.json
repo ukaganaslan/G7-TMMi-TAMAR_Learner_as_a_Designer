@@ -1,0 +1,21 @@
+{
+  "name": "co4-g07-sergenella",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate.mjs",
+    "validate:strict": "node scripts/validate.mjs --strict",
+    "test:e2e": "playwright test -c tests/e2e",
+    "check": "npm test && npm run validate && npm run test:e2e",
+    "pilot": "node scripts/pilot-report.mjs",
+    "docs": "node scripts/build-docs.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1"
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#35207F">
+  <title>TMMi Level 3 Değerlendirme Vakası · CO4_G07 Sergenella</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/aleo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-day="morning">
+  <header class="top">
+    <div class="brand">TMMi Level 3 değerlendirmesi</div>
+    <nav class="path" id="path" aria-label="Görev yolu" hidden></nav>
+    <div class="hud">
+      <div class="tally" id="tally" hidden></div>
+      <div class="prefs">
+        <button type="button" id="sound" aria-pressed="false">Efektler: kapalı</button>
+        <button type="button" id="motion" aria-pressed="true">Animasyonlar: açık</button>
+      </div>
+    </div>
+  </header>
+  <div class="wall" id="wall"></div>
+  <div class="layout" id="layout">
+    <main id="app"></main>
+    <aside id="side" hidden aria-label="Masa"></aside>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

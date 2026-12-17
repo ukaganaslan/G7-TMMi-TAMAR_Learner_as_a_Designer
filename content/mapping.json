@@ -1,0 +1,378 @@
+[
+  {
+    "unit": "K4",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 79,
+      "processArea": "3.1 Test Organization",
+      "goal": "G4",
+      "practice": "P4.4"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T09"
+    ],
+    "evidence": [
+      "EV09"
+    ]
+  },
+  {
+    "unit": "K4",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 86,
+      "processArea": "3.2 Test Training Program",
+      "goal": "G2",
+      "practice": "P2.2"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T03",
+      "T10"
+    ],
+    "evidence": [
+      "EV01"
+    ]
+  },
+  {
+    "unit": "K4",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 86,
+      "processArea": "3.2 Test Training Program",
+      "goal": "G2",
+      "practice": "P2.3"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T03",
+      "T04"
+    ],
+    "evidence": [
+      "EV01",
+      "EV02"
+    ]
+  },
+  {
+    "unit": "K4",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 92,
+      "processArea": "3.3 Test Process and Integration",
+      "goal": "G3",
+      "practice": "P3.2"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T03",
+      "T05"
+    ],
+    "evidence": [
+      "EV04"
+    ]
+  },
+  {
+    "unit": "K4",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 93,
+      "processArea": "3.3 Test Process and Integration",
+      "goal": "G3",
+      "practice": "P3.3"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T03",
+      "T05"
+    ],
+    "evidence": [
+      "EV03"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 96,
+      "processArea": "3.4 Non-Functional Testing",
+      "goal": "G1",
+      "practice": "P1.1"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02",
+      "T07"
+    ],
+    "evidence": [
+      "EV07"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 97,
+      "processArea": "3.4 Non-Functional Testing",
+      "goal": "G1",
+      "practice": "P1.2"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02",
+      "T07"
+    ],
+    "evidence": [
+      "EV07"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 97,
+      "processArea": "3.4 Non-Functional Testing",
+      "goal": "G2",
+      "practice": "P2.1"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T07"
+    ],
+    "evidence": [
+      "EV08"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 97,
+      "processArea": "3.4 Non-Functional Testing",
+      "goal": "G2",
+      "practice": "P2.2"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T07"
+    ],
+    "evidence": [
+      "EV08"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 98,
+      "processArea": "3.4 Non-Functional Testing",
+      "goal": "G2",
+      "practice": "P2.3"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T07"
+    ],
+    "evidence": [
+      "EV08"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 104,
+      "processArea": "3.5 Peer Reviews",
+      "goal": "G1",
+      "practice": "P1.2"
+    },
+    "purposeTaught": true,
+    "inDepth": false,
+    "tasks": [],
+    "evidence": [
+      "EV06"
+    ]
+  },
+  {
+    "unit": "K5",
+    "ref": {
+      "source": "TMMi-v2.0",
+      "page": 105,
+      "processArea": "3.5 Peer Reviews",
+      "goal": "G2",
+      "practice": "P2.2"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T06"
+    ],
+    "evidence": [
+      "EV05"
+    ]
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 8,
+      "section": "2.2.3.5.1"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02",
+      "T10"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 14,
+      "section": "3.4.2.3–3.4.2.5"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T05"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 14,
+      "section": "3.4.2.4.1"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T10"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 15,
+      "section": "3.4.2.6"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 15,
+      "section": "3.4.2.7"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 15,
+      "section": "3.4.2.7.3"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T08"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 15,
+      "section": "3.4.3.4–3.4.3.5"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T08"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 26,
+      "section": "Ek 1 §1.3"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T01"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 27,
+      "section": "Ek 1 §1.4"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T02"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 30,
+      "section": "Ek 2 §2.2.4–2.2.5"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T08"
+    ],
+    "evidence": []
+  },
+  {
+    "unit": "K6",
+    "ref": {
+      "source": "TAMAR-R1.3",
+      "page": 35,
+      "section": "Ek 4 §4.5"
+    },
+    "purposeTaught": true,
+    "inDepth": true,
+    "tasks": [
+      "T09"
+    ],
+    "evidence": []
+  }
+]

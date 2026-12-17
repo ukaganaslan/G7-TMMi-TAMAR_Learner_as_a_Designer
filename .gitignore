@@ -1,0 +1,29 @@
+node_modules/
+.DS_Store
+
+# Test çıktıları
+test-results/
+playwright-report/
+
+# Yerel notlar, belgeler ve araçlar
+CLAUDE.md
+.claude/
+docs/
+notlar/
+scripts/build-docs.mjs
+scripts/pilot-report.mjs
+
+# Pilot verileri
+pilot-data/
+sergenella-*.json
+
+# Gizli bilgi ve yerel dosyalar
+.env
+.env.*
+*.pem
+*.key
+*.pdf
+*.zip
+*.log
+.vscode/
+.idea/

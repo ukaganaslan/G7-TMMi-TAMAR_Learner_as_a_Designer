@@ -1,0 +1,58 @@
+# main dalına her push'ta siteyi sınar ve GitHub Pages'e yayınlar.
+# Bir adım düşerse sonrakiler çalışmaz, site yayınlanmaz.
+# Repo ayarı: Settings → Pages → Source: "GitHub Actions"
+name: Test et ve yayınla
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  test:
+    name: Test et ve hazırla
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: 1) Bağımlılıkları kur
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: 2) Birim testleri
+        run: npm test
+      - name: 3) İçerik doğrulama
+        run: npm run validate
+      - name: 4) Uçtan uca test
+        run: npm run test:e2e
+      - name: 5) Yayın klasörünü hazırla
+        run: |
+          mkdir -p _public
+          cp -r site content _public/
+          echo '<meta http-equiv="refresh" content="0; url=site/">' > _public/index.html
+      - name: Yayın paketini aktar
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _public
+  deploy:
+    name: Yayınla
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 6) GitHub Pages'e yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4

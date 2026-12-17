@@ -1,0 +1,257 @@
+[
+  {
+    "id": "EV01",
+    "kind": "document",
+    "title": "Eğitim kayıt sistemi – 2026 ikinci yarıyıl özeti",
+    "source": "Merkezi eğitim koordinasyonu, anonim kayıt çıktısı",
+    "body": "30 Kasım 2026 tarihli eğitim dökümü. Altı eğitim oturumunun tamamı için konu, tarih ve katılım listesi mevcut. 24 hedef katılımcıdan 21’i en az bir oturumu tamamlamış; üç muafiyet kaydından ikisinde gerekçe var. Altı oturumdan ikisinde eğitim sonu uygulama değerlendirmesi ve sonuç kaydı var; diğer dördünde yalnızca katılım listesi ve eğitmen sunumu bulunuyor. Yetkinlik matrisi sadece Mavi ve Yeşil ekipleri için güncellenmiş. Turuncu ve Mor kayıtları merkezi sistemde görüntülenebiliyor, ve rol atamalarında doğrudan kullanılıyor; yalnızca yetkinlik matrisi senkronizasyonu gecikmiş.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 86,
+          "processArea": "3.2 Test Training Program",
+          "goal": "G2",
+          "practice": "P2.2"
+        },
+        "strength": "partial",
+        "note": "Birincil eşleme P2.2. Altı oturumun kayıtları ve dört ekipte kayıt kullanımı sistematik; tek muafiyet gerekçesi ve matris senkronizasyonu eksikliği kayıtların kullanımını önemli ölçüde engellemiyor. TAMAR §3.4.2.4.1 (s.14) uyarınca L adayı; P için anlamlı uygulama zayıflığı gerekir. F için eksiklerin etkisi ve yaygınlık ayrıca doğrulanmalı."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 86,
+          "processArea": "3.2 Test Training Program",
+          "goal": "G2",
+          "practice": "P2.3"
+        },
+        "strength": "partial",
+        "note": "İkincil destek; T03 birincil eşleme ister. İki oturum için değerlendirme sonucu kaydı EV02 mülakatıyla örtüşür; program düzeyinde etki ve revizyon kanıtı sınırlıdır."
+      }
+    ]
+  },
+  {
+    "id": "EV02",
+    "kind": "interview",
+    "title": "Eğitim sonrası kazanım değerlendirmesi – görüşme",
+    "source": "Eğitim koordinatörü, anonim mülakat notu",
+    "body": "2 Aralık 2026. “Altı oturumun ikisinde Mavi ve Yeşil ekiplerden gelen katılımcılara gerçek iş örneği üzerinden uygulama yaptırdık. Önceki ve sonraki sonuçları eğitmenlerle karşılaştırdık; bir oturumun örneklerini bu sonuçlara göre değiştirdik. Diğer dört oturum için katılımı kontrol ettik fakat kazanım değerlendirmesini yoğunluk nedeniyle erteledik. Yönetim sunumunda programı başarılı gösterdik; programın tamamının etkinliği için ayrı bir değerlendirme veya dönemsel gözden geçirme henüz yapmadık.” Görüşmecinin işaret ettiği iki değerlendirme, EV01 dökümünde kayıtlıdır. Koordinatör ayrıca dört ekibin merkezi katılım kayıtlarını rol atamalarında kullandığını, iki ekipte matris aktarımının geciktiğini ve bir muafiyet gerekçesinin eksik olduğunu doğruladı.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 86,
+          "processArea": "3.2 Test Training Program",
+          "goal": "G2",
+          "practice": "P2.3"
+        },
+        "strength": "partial",
+        "note": "İki oturumda etkinlik değerlendirmesi ve sınırlı iyileştirme vardır; dört oturum ve program düzeyindeki değerlendirme eksiktir. EV01, değerlendirmelerin kapsamını doğrular; içerik revizyonu ve program sonucu için ek belge gerekir."
+      }
+    ]
+  },
+  {
+    "id": "EV03",
+    "kind": "record",
+    "title": "Süreç uygunluk incelemesi – örneklem takip kaydı",
+    "source": "İç kalite ofisi, anonim süreç doğrulama tablosu",
+    "body": "25 Kasım 2026. Ortak test süreci v3.2 için yedi örneklem projesinin inceleme kaydı: M1, Y1 ve T1 için test planı, risk listesi ve test tasarım çıktıları ortak kriterlerle incelenmiş; üç uygunsuzluk bulunmuş, ikisi kapatılmış, biri için sorumlu atanmış. M2, Y2, T2 ve R1 için yalnızca doküman bağlantıları listelenmiş; uygunluk incelemesi veya etkinlik/kullanışlılık sonucu kaydedilmemiş. İncelenen üç projede süreç kullanışlılığına ilişkin kısa ekip geri bildirimi alınmış, ancak dört projenin geri bildirimi yok.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 93,
+          "processArea": "3.3 Test Process and Integration",
+          "goal": "G3",
+          "practice": "P3.3"
+        },
+        "strength": "partial",
+        "note": "Süreç varlıklarının fiilen kullanımı ve uygunluğu üç projede objektif olarak değerlendirilmiş, bir bulgu açık kalmıştır; diğer dört proje için bağlantı listesi objektif uygunluk incelemesi yerine geçmez. Bu kayıt dağıtım izlemesinden ziyade süreç uygunluğunu inceler."
+      }
+    ]
+  },
+  {
+    "id": "EV04",
+    "kind": "email",
+    "title": "Ortak test süreci dağıtım durumu – e-posta",
+    "source": "Merkezi süreç koordinasyonu, anonim e-posta arşivi",
+    "body": "24 Kasım 2026, konu: v3.2 geçiş kontrolü. “Yedi örneklem projesinin tümüne v3.2 paketini ve uyarlama rehberini gönderdik; başlangıç tanıtımları tamamlandı. M1, Y1 ve T1 için kullanım durumu, uyarlama kararı ve sürüm geçişi haftalık panoda doğrulandı. T1’deki uyarlama sorunu için destek kaydı açtık, kapanışını gelecek hafta izleyeceğiz. M2, Y2, T2 ve R1’den yalnızca teslim alındı yanıtı var. Bu dört projenin kullanımını veya sapmalarını kontrol etmedik; dağıtım planının sonraki güncellemesi henüz yapılmadı.”",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 92,
+          "processArea": "3.3 Test Process and Integration",
+          "goal": "G3",
+          "practice": "P3.2"
+        },
+        "strength": "partial",
+        "note": "Dağıtımın duyurulması ve varlıkların teslimi, kullanımın izlendiğini tek başına göstermez. Kullanım, uyarlama ve sorun takibi üç projeyle sınırlıdır. EV03 bağımsız bir uygunluk boyutunda aynı kapsam boşluğunu görünür kılar."
+      }
+    ]
+  },
+  {
+    "id": "EV05",
+    "kind": "metric",
+    "title": "Test temeli incelemeleri – metrik dökümü",
+    "source": "İş takip sistemi, anonim raporlama çıktısı",
+    "body": "1 Eylül–30 Kasım 2026 döneminde örneklemdeki yedi projeden seçilen 36 yüksek riskli gereksinim/user story incelendi. 29 iş öğesinde bir inceleme kaydı var; bunların yalnızca 12’sinde QA rolünün test edilebilirlik yorumu veya kabul kriteri katkısı izlenebiliyor (M1: 5, Y1: 4, T1: 3). Bu 12 öğede 9 test edilebilirlik sorunu kaydedilmiş, 7’si gereksinim revizyonuyla giderilmiş. Kalan 17 inceleme kaydı iş analisti veya geliştirici onayından ibaret; 7 öğede inceleme izi yok. Aynı dönemde 180 kod pull request incelemesinin 176’sı onaylanmış.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 105,
+          "processArea": "3.5 Peer Reviews",
+          "goal": "G2",
+          "practice": "P2.2"
+        },
+        "strength": "partial",
+        "note": "Test uzmanının test temelini incelemesine ve gereksinimlerin iyileştirilmesine ilişkin uygulama izi var, fakat kapsam sınırlı. Kod inceleme oranı bu pratiğin gerçekleştiğini göstermez; PR P2.2 test temelini test edilebilirlik açısından incelemeyi hedefler."
+      }
+    ]
+  },
+  {
+    "id": "EV06",
+    "kind": "document",
+    "title": "Risk odaklı inceleme yaklaşımı – onaylı doküman",
+    "source": "Kalite ofisi, anonim süreç dokümanı",
+    "body": "1 Eylül 2026 tarihli, onaylı PR-04 v2.1: yüksek riskli gereksinimler, arayüz sözleşmeleri ve kritik test tasarımları inceleme listesine alınır; Agile ekipler için refinement/pair review, aşamalı ekipler için walkthrough öngörülür. QA ve iş analisti gereksinim incelemelerine katılır. Mavi, Yeşil ve Turuncu ekiplerinin eklerinde ürün riski ile inceleme türü eşleştirilmiş, dinamik test kapsamına etkisi kaydedilmiş. Mor ekibinin eki taslak ve yerel risk eşlemesi boş; R1 için merkezi kritik iş ürünü listesinde inceleme türü ve katılımcılar belirlenmiş. Dokümanın imza sayfasında tüm ekip liderlerinin onayı var; gerçekleşen inceleme oturumları ve sonuçları bu dokümanda tutulmuyor.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 104,
+          "processArea": "3.5 Peer Reviews",
+          "goal": "G1",
+          "practice": "P1.2"
+        },
+        "strength": "partial",
+        "note": "Üç ekipte yerel risk eşlemesi tamam; Mor ekibinde merkezi liste temel seçimi karşılıyor, ancak yerel risk eşlemesi ve dinamik test koordinasyonu eksik. TAMAR §3.4.2.4.1 (s.14) uyarınca amaç üzerinde önemli olumsuz etki yaratmayan sınırlı eksiklik nedeniyle L adayı; fiili inceleme kanıtı değildir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 105,
+          "processArea": "3.5 Peer Reviews",
+          "goal": "G2",
+          "practice": "P2.2"
+        },
+        "strength": "distractor",
+        "note": "T06 açısından onaylı yaklaşım dokümanı tek başına fiilen QA tarafından yapılan test edilebilirlik incelemesini ispatlamaz."
+      }
+    ]
+  },
+  {
+    "id": "EV07",
+    "kind": "interview",
+    "title": "Non-functional ürün riskleri – görüşme ve kayıt özeti",
+    "source": "Ürün risk koordinatörü, anonim mülakat notu",
+    "body": "2 Aralık 2026. “Yedi projenin beşinde (M1, M2, Y1, T1, R1) performans, güvenlik ve erişilebilirlik risklerini ortak risk kayıtlarına ekledik. Y1’de yoğunluk altında hasar portalının yavaşlaması risk olarak tanımlanmış ve etkisi yüksek işaretlenmişti; olasılık puanı boştu. M1 ve T1’de olasılık, etki, öncelik, gereksinim bağlantısı ve paydaş mutabakatı mevcut. Diğer üç kayıtta analiz eksik: Y1’de etki puanı mevcut, M2 ve R1’de yalnızca risk açıklaması ve sorumlu var. Y2 ve T2’de fonksiyonel risk listesi var, non-functional alanlar boş; kayıtların tamamlanması sonraki sürüme bırakıldı.” Görüşmeci kayıtların varlığını bildirmiştir; kayıtlar değerlendirme ekibine gösterilmemiş ve bağımsız doküman teyidi sağlanmamıştır.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 96,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G1"
+        },
+        "strength": "partial",
+        "note": "Risklerin belirlenmesi ile analiz edilip önceliklendirilmesi ayrı faaliyetlerdir. Beş projede tanımlama, yalnızca iki projede tamamlanmış analiz izi aktarılmıştır; tam dokümanların bağımsız doğrulanması gerekir. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 96,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G1",
+          "practice": "P1.1"
+        },
+        "strength": "partial",
+        "note": "Beş projede non-functional risk tanımlaması aktarılıyor; iki projede boşluk var. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 97,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G1",
+          "practice": "P1.2"
+        },
+        "strength": "partial",
+        "note": "Olasılık, etki, öncelik ve paydaş mutabakatı yalnızca iki projede tamamlanmış olarak aktarılıyor. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      }
+    ]
+  },
+  {
+    "id": "EV08",
+    "kind": "chat",
+    "title": "Non-functional test yaklaşımı – ekipler arası sohbet",
+    "source": "QA koordinasyon kanalı, anonim sohbet dışa aktarımı",
+    "body": "10 Kasım 2026, QA koordinasyon kanalı. Mavi QA: “M1’de performans riskine karşı yük/stres testi, 300 eşzamanlı kullanıcıda p95 ≤ 800 ms; ortam ve regresyon planı onaylandı.” Turuncu QA: “T1’de güvenlik taraması ve kritik açık kalmaması çıkış kriteri; paydaş onayı kayıtlı.” Yeşil QA: “Y1’de yük testi aracı kurulu, ama kullanıcı profili, kapasite hedefi ve çıkış kriteri henüz kararlaştırılmadı.” Mor QA: “R1’de erişilebilirlik kontrolü yapılacak, yöntem ve kabul ölçütü açık.” Koordinatör: “M2, Y2 ve T2 için ortak non-functional test yaklaşım kaydı gelmedi; araç lisans panosu yeşil.”",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 97,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G2"
+        },
+        "strength": "partial",
+        "note": "Risk temelli teknikler, kaynak/ortam, regresyon ve ölçülebilir çıkış koşulları bazı projelerde belirgin; diğerlerinde yaklaşım eksik. Sohbet beyanları plan ve onay kayıtlarıyla doğrulanmalıdır. Araç lisansının bulunması G2’nin başarısını göstermez. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 97,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G2",
+          "practice": "P2.1"
+        },
+        "strength": "partial",
+        "note": "Bazı kalite özellikleri risklerle ilişkilendirilmiş; tüm örneklemde kapsam ve hariç tutulan özellikler belirlenmemiş. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 97,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G2",
+          "practice": "P2.2"
+        },
+        "strength": "partial",
+        "note": "Teknik, araç, ortam ve regresyon kararları bazı projelerde mevcut; dokümanla doğrulama gerekiyor. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      },
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 98,
+          "processArea": "3.4 Non-Functional Testing",
+          "goal": "G2",
+          "practice": "P2.3"
+        },
+        "strength": "partial",
+        "note": "M1 ve T1 için ölçülebilir kriter beyanı var; Y1 ve R1 kriterleri eksik. Bu senaryoda ek teyit bulunmadığı için formal derece NR (TAMAR §3.4.2.7.1, s.15); partial yalnızca beyanın içerik desteğini gösterir."
+      }
+    ]
+  },
+  {
+    "id": "EV09",
+    "kind": "document",
+    "title": "Kalite ofisi iyileştirme planı – Aralık 2026",
+    "source": "Merkezi kalite ofisi, anonim plan taslağı",
+    "body": "4 Aralık 2026. Kalite ofisi, eğitim kazanımlarının izlenmesinde ve riskli gereksinimlerin QA incelemesi ile süreç uygunluğu kontrollerinde ekipler arası farklılıklar gözledi. Yeni bir gösterge paneli talebi var; mevcut araçların kullanım oranları ve yeni panelin katkısı henüz ölçülmedi. Y1 olayından sonra non-functional risk ve çıkış kriterlerinin yeniden ele alınması önerildi; ilgili kayıtlar bağımsız teyit bekliyor. Bu dönem süreç iyileştirmelerine 8 iş günü ayrıldı. Acil ürün riski müdahalesi ayrı operasyonel bütçeden yürütülüyor. Plan taslak; sorumlular önerilmiş ancak uygulama ve yaygınlaştırma sonuçları henüz yok.",
+    "supports": [
+      {
+        "ref": {
+          "source": "TMMi-v2.0",
+          "page": 79,
+          "processArea": "3.1 Test Organization",
+          "goal": "G4",
+          "practice": "P4.4"
+        },
+        "strength": "partial",
+        "note": "Risk ve kaynak temelli iyileştirme planı taslağı; onay ve uygulama izleri yok. T09 için karar girdisi."
+      }
+    ]
+  }
+]

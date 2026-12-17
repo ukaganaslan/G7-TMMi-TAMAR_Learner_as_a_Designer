@@ -1,0 +1,46 @@
+[
+  {
+    "id": "LO1",
+    "text": "Verilen kanıt alıntılarını TTP ve TPI pratikleri ile NFT hedeflerine, ilgili TMMi v2.0 referanslarını kullanarak eşler.",
+    "bloom": "apply",
+    "units": [
+      "K4",
+      "K5"
+    ]
+  },
+  {
+    "id": "LO2",
+    "text": "Verilen kanıtları değerlendirerek seçili pratik ve hedeflere gerekçeli N/P/L/F derecesi verir.",
+    "bloom": "evaluate",
+    "units": [
+      "K4",
+      "K5",
+      "K6"
+    ]
+  },
+  {
+    "id": "LO3",
+    "text": "TAMAR kurallarıyla minimum proje örneklemini hesaplar, NA ile NR durumlarını ayırt eder ve alt seviye bağımlılığını gözeterek verilen süreç alanı derecelerinden erişilen olgunluk seviyesini belirler.",
+    "bloom": "apply",
+    "units": [
+      "K6"
+    ]
+  },
+  {
+    "id": "LO4",
+    "text": "Dokümante edilen test süreci ile fiilen uygulanan test sürecini, kayıtların kapsamını ve kaynaklar arasındaki tutarlılığı karşılaştırarak ayırt eder.",
+    "bloom": "analyze",
+    "units": [
+      "K4",
+      "K5"
+    ]
+  },
+  {
+    "id": "LO5",
+    "text": "Test süreci iyileştirmelerini risk, etki ve bütçe kısıtlarına göre önceliklendirir.",
+    "bloom": "evaluate",
+    "units": [
+      "K4"
+    ]
+  }
+]

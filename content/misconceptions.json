@@ -1,0 +1,91 @@
+[
+  {
+    "id": "MC1",
+    "statement": "Görüşmede anlatıldı, o hâlde P.",
+    "whyWrong": "Teyitsiz beyan, uygulamanın derecesini belirlemek için yeterli veri sağlamaz.",
+    "correct": "Teyit yoksa yeterli veri bulunmayabilir; NR ile P farklıdır.",
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.2.7"
+      },
+      {
+        "source": "TAMAR-R1.3",
+        "page": 8,
+        "section": "2.2.3.5.1"
+      }
+    ],
+    "tasks": [
+      "T02"
+    ]
+  },
+  {
+    "id": "MC2",
+    "statement": "Katılım kaydı varsa eğitim etkindir.",
+    "whyWrong": "Katılım listesi öğrenme kazanımını veya program etkinliğini ölçmez.",
+    "correct": "Kazanım ve program etkinliği ayrı değerlendirilir.",
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 86,
+        "processArea": "3.2 Test Training Program",
+        "goal": "G2",
+        "practice": "P2.3"
+      }
+    ],
+    "tasks": [
+      "T04"
+    ]
+  },
+  {
+    "id": "MC3",
+    "statement": "F ve L, P derecelerini dengeler.",
+    "whyWrong": "Hedef derecesi aritmetik ortalama değildir; önemli zayıflıklar dikkate alınır.",
+    "correct": "Önemli zayıflıklar değerlendirilir; yüksek hedef derecesi gerekçelendirilir.",
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 14,
+        "section": "3.4.2.3"
+      }
+    ],
+    "tasks": [
+      "T05"
+    ]
+  },
+  {
+    "id": "MC4",
+    "statement": "Onaylı yaklaşım veya kod incelemesi yeterlidir.",
+    "whyWrong": "Yaklaşımın onaylanması veya kod incelemesi, test temelinin fiilen incelendiğini göstermez.",
+    "correct": "Test temelinin fiili QA incelemesi aranır.",
+    "refs": [
+      {
+        "source": "TMMi-v2.0",
+        "page": 105,
+        "processArea": "3.5 Peer Reviews",
+        "goal": "G2",
+        "practice": "P2.2"
+      }
+    ],
+    "tasks": [
+      "T06"
+    ]
+  },
+  {
+    "id": "MC5",
+    "statement": "Bazı alanlar güçlü ise Level 3 sağlanır.",
+    "whyWrong": "Olgunluk seviyesi çoğunluk oylamasıyla belirlenmez; P ve NR üst seviyeyi engeller.",
+    "correct": "P ve NR üst seviye başarısını engeller.",
+    "refs": [
+      {
+        "source": "TAMAR-R1.3",
+        "page": 15,
+        "section": "3.4.2.7.3"
+      }
+    ],
+    "tasks": [
+      "T08"
+    ]
+  }
+]
