@@ -5,7 +5,7 @@ TMMi v2.0 Level 3 ve TAMAR R1.3 için tarayıcıda oynanan, etkileşimli bir vak
 
 SENG 440 dersi için Group 7 tarafından hazırlandı.
 
-**Canlı site:** https://ukaganaslan.github.io/ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer/
+**Canlı site:** https://ukaganaslan.github.io/G7-TMMi-TAMAR_Learner_as_a_Designer/
 
 ## Nasıl oynanır?
 
@@ -24,8 +24,8 @@ Sonuç dosyasında isim yoktur, yalnızca rastgele bir katılımcı kodu bulunur
 Gereken: Python 3 (yalnızca dosyaları sunmak için) ve depoyu indirmek için Git.
 
 ```bash
-git clone https://github.com/ukaganaslan/ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer.git
-cd ukaganaslan-G7-TMMi-TAMAR_Learner_as_a_Designer
+git clone https://github.com/ukaganaslan/G7-TMMi-TAMAR_Learner_as_a_Designer.git
+cd G7-TMMi-TAMAR_Learner_as_a_Designer
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
